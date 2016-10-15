@@ -2,12 +2,13 @@
 
 
 ### Was ist "Datenparty"?
-DatenParty ist eine App für iOS und Android die sich in Zukunft an allen verfügbaren SocialMedia und News Feeds bedienen soll um im Moment von Ereignissen wie z.B. der Putsch in der Türkei oder der Amokläufer in München den Überblick zu behalten indem man alle gesammelten Informatinonen zusammenführt und doppelte News rausfiltert und wichtige news nach bestimmten Kriterien ordnet.
+DatenParty ist eine App für iOS und Android die sich in Zukunft an allen verfügbaren SocialMedia und News Feeds bedienen soll um bei Ereignissen wie z.B. der Putsch in der Türkei oder der Amokläufer in München den Überblick zu behalten. Indem man alle gesammelten Informationen zusammenführt, doppelte News rausfiltert und wichtige News verifiziert wollen wir es leichter machen den Überblick zu behalten.
 
 ### Wie kam die Idee?
-Die idee kam auf als der gescheiterte Militär Putsch in der Türkei statt fand. Zu diesem Zeitpunkt gab es sehr viel verwirrung auf sozialen Medien durch mehrfaches posten der selben News oder sogar falscher News und Augenzeugen berichten. Auch übertragbar auf den Amoklauf in München vor einiger zeit.
+Die Idee kam auf als der gescheiterte Militär Putsch in der Türkei stattfand. Zu diesem Zeitpunkt gab es sehr viel Verwirrung auf sozialen Medien. Unteranderem durch mehrfaches posten derselben oder sogar falscher News und Augenzeugenberichten gab es sehr viel Verwirrung.
+Also wurde überlegt wie man dafür eine Lösung finden kann!
 
 ### Wer ist Team "Datenparty"?
-Das Team DartenParty besteht aus Noah, Jan, Tomas, Maurice, Bent, Keanu, ... und Malte. Ein Team aus mehr und weniger erfahrenen Programmierer die sich bei JugendHackt kennengelernt haben. Alle mit dem Ziel verwirrung zu verhindern und den Menschen den Überblick zu verschaffen.
+Das Team DatenParty besteht aus Noah, Jan, Tomas, Maurice, Bent, Keanu, Benedict  und Malte. Ein Team aus mehr und weniger erfahrenen Programmierer die sich bei JugendHackt kennengelernt haben. Alle mit dem Ziel Verwirrung zu verhindern und den Menschen den Überblick zu verschaffen.
 
 
