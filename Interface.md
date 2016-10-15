@@ -9,7 +9,7 @@
 # iOS Interface
 **Die iPhone App im Überblick**
 
-![](http://fs5.directupload.net/images/161015/8d4yws8g.png)
+![](http://maschini.de/wp-content/uploads/2016/10/doku-1.png)
 
 
 ***
