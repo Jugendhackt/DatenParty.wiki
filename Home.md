@@ -9,6 +9,10 @@ Die Idee kam auf als der gescheiterte Militär Putsch in der Türkei stattfand. 
 Also wurde überlegt wie man dafür eine Lösung finden kann!
 
 ### Wer ist "Datenparty"?
+
+Aktuelle Projektteilnehmer: Maurice, Collin und Malte!
+
+_veraltet_
 Das Team DatenParty besteht aus Noah, Jan, Tomas, Maurice, Bent, Keanu, Benedict  und Malte. Ein Team aus mehr und weniger erfahrenen Programmierer die sich bei JugendHackt kennengelernt haben. Alle mit dem Ziel Verwirrung zu verhindern und den Menschen den Überblick zu verschaffen.
 
 
