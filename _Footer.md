@@ -1,2 +1,2 @@
 # JA, WIR MACHEN WEITER
-### Mehr Infos folgen
+### Und zwar [Neues Repository](https://github.com/MaschiniDev/DatenParty)
